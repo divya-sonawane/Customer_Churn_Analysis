@@ -1,0 +1,8 @@
+The exploratory data analysis reveals that 26.54% of customers have churned, indicating a considerable retention issue for the telecom provider. Senior citizens show a notably higher churn rate, highlighting a segment that may require more support or better service customization. 
+Tenure analysis shows that customers with very short service durations (1–2 months) are much more likely to churn, meaning early experience has a major impact on customer loyalty.
+
+Contract type is one of the strongest predictors: 
+Month-to-month customers churn the most, while customers with one- or two-year contracts tend to stay significantly longer. Service-related features also show clear patterns—customers who lack services such as OnlineSecurity, TechSupport, OnlineBackup, DeviceProtection, StreamingTV, and StreamingMovies exhibit higher churn, suggesting that value-added services improve retention. 
+Additionally, payment method analysis indicates that customers using Electronic Check have higher churn, possibly due to dissatisfaction or perceived inconvenience.
+
+Overall, the EDA highlights that tenure, contract type, service subscriptions, and payment method are the most influential factors affecting churn. Improving onboarding, offering attractive long-term plans, encouraging adoption of support/security services, and addressing payment experience issues can significantly help reduce churn.
